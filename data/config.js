@@ -257,9 +257,9 @@ window.CONFIG = {
         back:  "img/hbf/hbf-plant1.jpg",
       },
       gallery: [
+         { src: "img/hbf/hbf-plant3.jpg", caption: "Hidden Berry Freak Tag 46" },
         { src: "img/hbf/hbf-plant1.jpg", caption: "Hidden Berry Freak Tag 23" },
         { src: "img/hbf/hbf-plant2.jpg", caption: "..." },
- 
       ]
     },
     {
@@ -304,13 +304,13 @@ window.CONFIG = {
         front: "img/zii/zii-front.jpg",
       },
     }, 
-   /* {
+    {
       id: "santa",
       name: "Santas Crisis",
       type: "Feminisiert & Autoflower",
       born: "Jun 2026",
       packSize: "Samen",
-      status: "Vorbereitung",                 // frei wählbar: z. B. "Testphase", "Ausverkauft"
+      status: "Xmas 2026 Special",                 // frei wählbar: z. B. "Testphase", "Ausverkauft"
       filterTags: ["Kush", "Haze", "Pfeffer"],
 
     
@@ -343,6 +343,6 @@ window.CONFIG = {
       pack: {
         front: "img/santa/santa-front.jpg",
       },
-    } */
+    } 
   ]
 };
